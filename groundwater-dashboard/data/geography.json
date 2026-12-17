@@ -1,1 +1,934 @@
-{"meta":{"title":"Hill Country Field Station and surrounding Middle Trinity","crs":"EPSG:4326","mappedSites":25,"coordinateNote":"Local markers are digitized approximations; published well coordinates have unspecified positional accuracy. Unmapped chemical site labels remain available in the data table.","divideNote":"Approximate, manually traced groundwater divide; not a surveyed boundary or current groundwater surface.","georeference":{"sourceFigure":"Thesis Figure 2B, embedded image2.png native 955 x 1053 pixels","controls":[{"label":"Farm Well 5747607","x":495,"y":691,"lat":30.331362,"lon":-98.138787,"fitResidualMeters":3.4},{"label":"Johanson Monitor Well 1 5747313","x":580,"y":616,"lat":30.337408,"lon":-98.132265,"fitResidualMeters":3.7},{"label":"Johanson 2 5747314","x":577,"y":650,"lat":30.334475,"lon":-98.132572,"fitResidualMeters":21.8},{"label":"Buddy RV 5747316","x":594,"y":656,"lat":30.334283,"lon":-98.130992,"fitResidualMeters":19.5},{"label":"Hegemier 5747602","x":643,"y":996,"lat":30.306662,"lon":-98.127214,"fitResidualMeters":0.9}],"coefficientsLonLat":[[7.76720312481155e-05,-1.1836084083259281e-07],[3.4978110344029734e-07,-8.083487968046251e-05],[-98.17749737165876,30.38725300504817]],"maxControlResidualMeters":21.8,"displayUncertaintyMeters":150},"unmappedNotes":["RCN W2 and NWW are not explicitly located in the thesis Figure 2B; no inferred alias was used.","Pedernales subsite names Hamilton/LT/unspecified could not be matched unambiguously to individual square symbols.","5747318 is Edge Spring in Hunt Table 2 while the chemistry export classifies a numeric label as a well; it remains unmapped pending identity review.","Other regional laboratory labels lack defensible coordinates in the available source set."]},"sites":[{"id":"ec-cp","label":"Elder Creek convergence pool","lat":30.332875,"lon":-98.140057,"type":"Surface water","coordinateBasis":"Approximate marker digitized from thesis Figure 2B, affine fit to five Hunt (2023) Table 2 wells","coordinateConfidence":"approximate","uncertaintyMeters":150,"description":"CS & CP share a marker in Figure 2B; sublocations not separated.","source":"Vivian thesis draft3 JB_DR, Figure 2B; control coordinates Hunt (2023), Table 2","sourceUrl":"https://doi.org/10.18738/T8/SF0BXT","pixel":[479,672]},{"id":"ec-cs","label":"Elder Creek convergence stream","lat":30.332875,"lon":-98.140057,"type":"Surface water","coordinateBasis":"Approximate marker digitized from thesis Figure 2B, affine fit to five Hunt (2023) Table 2 wells","coordinateConfidence":"approximate","uncertaintyMeters":150,"description":"CS & CP share a marker in Figure 2B; sublocations not separated.","source":"Vivian thesis draft3 JB_DR, Figure 2B; control coordinates Hunt (2023), Table 2","sourceUrl":"https://doi.org/10.18738/T8/SF0BXT","pixel":[479,672]},{"id":"ec-head","label":"Elder Creek head","lat":30.3315,"lon":-98.139042,"type":"Spring / surface water","coordinateBasis":"Approximate marker digitized from thesis Figure 2B, affine fit to five Hunt (2023) Table 2 wells","coordinateConfidence":"approximate","uncertaintyMeters":150,"description":"S1 & Head are closely spaced in Figure 2B; individual assignment is approximate.","source":"Vivian thesis draft3 JB_DR, Figure 2B; control coordinates Hunt (2023), Table 2","sourceUrl":"https://doi.org/10.18738/T8/SF0BXT","pixel":[492,689]},{"id":"ec-s1","label":"Elder Creek Spring 1","lat":30.331824,"lon":-98.139665,"type":"Spring","coordinateBasis":"Approximate marker digitized from thesis Figure 2B, affine fit to five Hunt (2023) Table 2 wells","coordinateConfidence":"approximate","uncertaintyMeters":150,"description":"S1 & Head are closely spaced in Figure 2B; individual assignment is approximate.","source":"Vivian thesis draft3 JB_DR, Figure 2B; control coordinates Hunt (2023), Table 2","sourceUrl":"https://doi.org/10.18738/T8/SF0BXT","pixel":[484,685]},{"id":"ec-s2","label":"Elder Creek Spring 2","lat":30.331016,"lon":-98.140205,"type":"Spring","coordinateBasis":"Approximate marker digitized from thesis Figure 2B, affine fit to five Hunt (2023) Table 2 wells","coordinateConfidence":"approximate","uncertaintyMeters":150,"description":"Named marker in thesis Figure 2B.","source":"Vivian thesis draft3 JB_DR, Figure 2B; control coordinates Hunt (2023), Table 2","sourceUrl":"https://doi.org/10.18738/T8/SF0BXT","pixel":[477,695]},{"id":"ps","label":"Pig Spring","lat":30.333039,"lon":-98.141301,"type":"Spring","coordinateBasis":"Approximate marker digitized from thesis Figure 2B, affine fit to five Hunt (2023) Table 2 wells","coordinateConfidence":"approximate","uncertaintyMeters":150,"description":"Named marker in thesis Figure 2B.","source":"Vivian thesis draft3 JB_DR, Figure 2B; control coordinates Hunt (2023), Table 2","sourceUrl":"https://doi.org/10.18738/T8/SF0BXT","pixel":[463,670]},{"id":"rcn-cs1","label":"Roy Creek North Comma Spring 1","lat":30.329894,"lon":-98.146569,"type":"Spring","coordinateBasis":"Approximate marker digitized from thesis Figure 2B, affine fit to five Hunt (2023) Table 2 wells","coordinateConfidence":"approximate","uncertaintyMeters":150,"description":"Named marker in thesis Figure 2B.","source":"Vivian thesis draft3 JB_DR, Figure 2B; control coordinates Hunt (2023), Table 2","sourceUrl":"https://doi.org/10.18738/T8/SF0BXT","pixel":[395,709]},{"id":"rcn-cs2","label":"Roy Creek North Comma Spring 2","lat":30.329005,"lon":-98.14672,"type":"Spring","coordinateBasis":"Approximate marker digitized from thesis Figure 2B, affine fit to five Hunt (2023) Table 2 wells","coordinateConfidence":"approximate","uncertaintyMeters":150,"description":"Named marker in thesis Figure 2B.","source":"Vivian thesis draft3 JB_DR, Figure 2B; control coordinates Hunt (2023), Table 2","sourceUrl":"https://doi.org/10.18738/T8/SF0BXT","pixel":[393,720]},{"id":"rcn-w3","label":"Roy Creek North Water 3","lat":30.324641,"lon":-98.146935,"type":"Surface water","coordinateBasis":"Approximate marker digitized from thesis Figure 2B, affine fit to five Hunt (2023) Table 2 wells","coordinateConfidence":"approximate","uncertaintyMeters":150,"description":"Named marker in thesis Figure 2B.","source":"Vivian thesis draft3 JB_DR, Figure 2B; control coordinates Hunt (2023), Table 2","sourceUrl":"https://doi.org/10.18738/T8/SF0BXT","pixel":[390,774]},{"id":"rcn-w1","label":"Roy Creek North Water 1","lat":30.321892,"lon":-98.147,"type":"Surface water","coordinateBasis":"Approximate marker digitized from thesis Figure 2B, affine fit to five Hunt (2023) Table 2 wells","coordinateConfidence":"approximate","uncertaintyMeters":150,"description":"Named marker in thesis Figure 2B.","source":"Vivian thesis draft3 JB_DR, Figure 2B; control coordinates Hunt (2023), Table 2","sourceUrl":"https://doi.org/10.18738/T8/SF0BXT","pixel":[389,808]},{"id":"rcn-bath","label":"Roy Creek North Bath","lat":30.320033,"lon":-98.146682,"type":"Surface water","coordinateBasis":"Approximate marker digitized from thesis Figure 2B, affine fit to five Hunt (2023) Table 2 wells","coordinateConfidence":"approximate","uncertaintyMeters":150,"description":"Named marker in thesis Figure 2B.","source":"Vivian thesis draft3 JB_DR, Figure 2B; control coordinates Hunt (2023), Table 2","sourceUrl":"https://doi.org/10.18738/T8/SF0BXT","pixel":[393,831]},{"id":"rcs-resurgence","label":"Roy Creek South Resurgence 1","lat":30.315433,"lon":-98.151555,"type":"Spring / surface water","coordinateBasis":"Approximate marker digitized from thesis Figure 2B, affine fit to five Hunt (2023) Table 2 wells","coordinateConfidence":"approximate","uncertaintyMeters":150,"description":"Named marker in thesis Figure 2B.","source":"Vivian thesis draft3 JB_DR, Figure 2B; control coordinates Hunt (2023), Table 2","sourceUrl":"https://doi.org/10.18738/T8/SF0BXT","pixel":[330,888]},{"id":"rcs-road","label":"Roy Creek South Road","lat":30.31535,"lon":-98.150467,"type":"Surface water","coordinateBasis":"Approximate marker digitized from thesis Figure 2B, affine fit to five Hunt (2023) Table 2 wells","coordinateConfidence":"approximate","uncertaintyMeters":150,"description":"Named marker in thesis Figure 2B.","source":"Vivian thesis draft3 JB_DR, Figure 2B; control coordinates Hunt (2023), Table 2","sourceUrl":"https://doi.org/10.18738/T8/SF0BXT","pixel":[344,889]},{"id":"rcs-tb","label":"Roy Creek South Trail Bridge","lat":30.30654,"lon":-98.151206,"type":"Spring / surface water","coordinateBasis":"Approximate marker digitized from thesis Figure 2B, affine fit to five Hunt (2023) Table 2 wells","coordinateConfidence":"approximate","uncertaintyMeters":150,"description":"Named marker in thesis Figure 2B; precise spring/surface-water classification unresolved.","source":"Vivian thesis draft3 JB_DR, Figure 2B; control coordinates Hunt (2023), Table 2","sourceUrl":"https://doi.org/10.18738/T8/SF0BXT","pixel":[334,998]},{"id":"rcs-top","label":"Roy Creek South Top","lat":30.305162,"lon":-98.148326,"type":"Spring / surface water","coordinateBasis":"Approximate marker digitized from thesis Figure 2B, affine fit to five Hunt (2023) Table 2 wells","coordinateConfidence":"approximate","uncertaintyMeters":150,"description":"Named marker in thesis Figure 2B; precise spring/surface-water classification unresolved.","source":"Vivian thesis draft3 JB_DR, Figure 2B; control coordinates Hunt (2023), Table 2","sourceUrl":"https://doi.org/10.18738/T8/SF0BXT","pixel":[371,1015]},{"id":"rcs-lds","label":"Roy Creek South Little Deadmans Spring","lat":30.304838,"lon":-98.147781,"type":"Spring","coordinateBasis":"Approximate marker digitized from thesis Figure 2B, affine fit to five Hunt (2023) Table 2 wells","coordinateConfidence":"approximate","uncertaintyMeters":150,"description":"Named marker in thesis Figure 2B; described as upstream spring in thesis text.","source":"Vivian thesis draft3 JB_DR, Figure 2B; control coordinates Hunt (2023), Table 2","sourceUrl":"https://doi.org/10.18738/T8/SF0BXT","pixel":[378,1019]},{"id":"deadmans-creek","label":"Deadmans Creek","lat":30.316677,"lon":-98.172687,"type":"Surface water / spring","coordinateBasis":"Approximate Deadmans Hole group centroid in thesis Figure 2B; individual sublocation unresolved","coordinateConfidence":"group location only","uncertaintyMeters":300,"description":"The three chemistry labels share the displayed group location; the map does not establish which brown marker corresponds to each sublocation.","source":"Vivian thesis draft3 JB_DR, Figure 2B","sourceUrl":"https://doi.org/10.18738/T8/SF0BXT","pixel":[58,873]},{"id":"deadmans-hole-pool","label":"Deadmans Hole pool","lat":30.316677,"lon":-98.172687,"type":"Surface water / spring","coordinateBasis":"Approximate Deadmans Hole group centroid in thesis Figure 2B; individual sublocation unresolved","coordinateConfidence":"group location only","uncertaintyMeters":300,"description":"The three chemistry labels share the displayed group location; the map does not establish which brown marker corresponds to each sublocation.","source":"Vivian thesis draft3 JB_DR, Figure 2B","sourceUrl":"https://doi.org/10.18738/T8/SF0BXT","pixel":[58,873]},{"id":"deadmans-hole-upper","label":"Deadmans Hole upper","lat":30.316677,"lon":-98.172687,"type":"Surface water / spring","coordinateBasis":"Approximate Deadmans Hole group centroid in thesis Figure 2B; individual sublocation unresolved","coordinateConfidence":"group location only","uncertaintyMeters":300,"description":"The three chemistry labels share the displayed group location; the map does not establish which brown marker corresponds to each sublocation.","source":"Vivian thesis draft3 JB_DR, Figure 2B","sourceUrl":"https://doi.org/10.18738/T8/SF0BXT","pixel":[58,873]},{"id":"farm-well","label":"Mirasol Farm Well (5747607)","lat":30.331362,"lon":-98.138787,"type":"Well","aquifer":"Cow Creek","coordinateBasis":"Published decimal-degree coordinates, Hunt (2023), Table 2, printed pp.85–87; exact identifier match","coordinateConfidence":"published coordinates","uncertaintyMeters":null,"description":"Coordinate accuracy was not specified in the source table; decimal precision is not survey accuracy.","source":"Hunt (2023), Table 2","sourceUrl":"https://doi.org/10.18738/T8/SF0BXT"},{"id":"well-5747313","label":"Johanson Monitor Well 1 (5747313)","lat":30.337408,"lon":-98.132265,"type":"Well","aquifer":"Middle Trinity","coordinateBasis":"Published decimal-degree coordinates, Hunt (2023), Table 2, printed pp.85–87; exact identifier match","coordinateConfidence":"published coordinates","uncertaintyMeters":null,"description":"Coordinate accuracy was not specified in the source table; decimal precision is not survey accuracy.","source":"Hunt (2023), Table 2","sourceUrl":"https://doi.org/10.18738/T8/SF0BXT"},{"id":"well-5747314","label":"Johanson 2 (5747314)","lat":30.334475,"lon":-98.132572,"type":"Well","aquifer":"Middle Trinity","coordinateBasis":"Published decimal-degree coordinates, Hunt (2023), Table 2, printed pp.85–87; exact identifier match","coordinateConfidence":"published coordinates","uncertaintyMeters":null,"description":"Coordinate accuracy was not specified in the source table; decimal precision is not survey accuracy.","source":"Hunt (2023), Table 2","sourceUrl":"https://doi.org/10.18738/T8/SF0BXT"},{"id":"well-5747316","label":"Buddy RV (5747316)","lat":30.334283,"lon":-98.130992,"type":"Well","aquifer":"Cow Creek","coordinateBasis":"Published decimal-degree coordinates, Hunt (2023), Table 2, printed pp.85–87; exact identifier match","coordinateConfidence":"published coordinates","uncertaintyMeters":null,"description":"Coordinate accuracy was not specified in the source table; decimal precision is not survey accuracy.","source":"Hunt (2023), Table 2","sourceUrl":"https://doi.org/10.18738/T8/SF0BXT"},{"id":"well-5747602","label":"Hegemier (5747602)","lat":30.306662,"lon":-98.127214,"type":"Well","aquifer":"Middle Trinity","coordinateBasis":"Published decimal-degree coordinates, Hunt (2023), Table 2, printed pp.85–87; exact identifier match","coordinateConfidence":"published coordinates","uncertaintyMeters":null,"description":"Coordinate accuracy was not specified in the source table; decimal precision is not survey accuracy.","source":"Hunt (2023), Table 2","sourceUrl":"https://doi.org/10.18738/T8/SF0BXT"},{"id":"well-5748505","label":"Murphy TWDB (5748505)","lat":30.296467,"lon":-98.072067,"type":"Well","aquifer":"Lower Glen Rose","coordinateBasis":"Published decimal-degree coordinates, Hunt (2023), Table 2, printed pp.85–87; exact identifier match","coordinateConfidence":"published coordinates","uncertaintyMeters":null,"description":"Coordinate accuracy was not specified in the source table; decimal precision is not survey accuracy.","source":"Hunt (2023), Table 2","sourceUrl":"https://doi.org/10.18738/T8/SF0BXT"}],"divide":{"type":"FeatureCollection","features":[{"type":"Feature","properties":{"label":"Approximate Middle Trinity groundwater divide","source":"Thesis Figure 2A, attributed there to Hunt (2023b); digitized approximation, not original divide GIS","sourceUrl":"https://doi.org/10.18738/T8/SF0BXT","uncertaintyMeters":300,"uncertaintyNote":"300 m is a conservative display tolerance chosen for this digitization, not a measured confidence interval. The source divide is itself approximate and may move with groundwater conditions.","method":"Manual line tracing; Figure 2A affine registration through Figure 2B to five Table 2 well coordinates."},"geometry":{"type":"LineString","coordinates":[[-98.084129,30.380384],[-98.080333,30.370904],[-98.076996,30.359434],[-98.078617,30.353467],[-98.081691,30.34676],[-98.083818,30.34204],[-98.087638,30.336332],[-98.091972,30.33237],[-98.09849,30.327672],[-98.105026,30.324219],[-98.113019,30.320276],[-98.120524,30.31633],[-98.126566,30.312376],[-98.131118,30.306672],[-98.135433,30.301465],[-98.13949,30.295261],[-98.143311,30.289554],[-98.148093,30.282855],[-98.153843,30.275664],[-98.159841,30.268722]]}}]},"geology":{"type":"geojson","url":"data/geology.geojson","label":"Bedrock geology · Hunt 2023","attribution":"Hunt (2023), UT Austin Bureau of Economic Geology; Texas Data Repository (CC0)","sourceUrl":"https://doi.org/10.18738/T8/SF0BXT","description":"Original published bedrock GIS polygons; 3 m simplification for browser display. Mapped contacts describe surface bedrock, not necessarily a well’s screened aquifer. No extrapolation beyond source coverage.","geometryRepairNote":"Two published source polygons had self intersecting rings; standard make_valid repair was applied before simplification.","featureCount":161,"legend":[{"unit":"Ked","label":"Edwards Limestone","color":"#c7c8b7"},{"unit":"Kwal","label":"Walnut Clay","color":"#d7d76c"},{"unit":"Kgrud","label":"Glen Rose undivided","color":"#cfebdf"},{"unit":"Kgru","label":"Upper Glen Rose Limestone","color":"#b1d6b0"},{"unit":"Kgrl","label":"Lower Glen Rose Limestone","color":"#93bdb0"},{"unit":"Khe","label":"Hensel Sandstone","color":"#f4e8d5"},{"unit":"Kcc","label":"Cow Creek Limestone","color":"#c7d8dc"},{"unit":"Kha","label":"Hammett Shale","color":"#b4b4b4"},{"unit":"Ksy","label":"Sycamore Sandstone","color":"#f5caa0"},{"unit":"Unknown","label":"Unclassified polygon","color":"#dedede"}]},"sources":[{"id":"hunt2023","title":"Hunt (2023) Hydrogeology of Hamilton Pool and Reimers Ranch, Phase 2","url":"https://doi.org/10.18738/T8/SF0BXT","license":"CC0 1.0 (Texas Data Repository v7.1 metadata, accessed 2026-11-13)","usedFor":"Published Table 2 well coordinates and original bedrock GIS layer Geology_bedrock_units_2023 from Geology_v3_2023.tar (file296411)."},{"id":"thesis","title":"Vivian thesis draft3 JB_DR, Figure 2","url":null,"usedFor":"Named local site marker locations and approximate groundwater divide traced from the user supplied map; not the instructions/comments in the draft."}]}
+{
+  "meta": {
+    "title": "Hill Country Field Station and surrounding Middle Trinity",
+    "crs": "EPSG:4326",
+    "mappedSites": 34,
+    "coordinateNote": "Map coordinates come from the main table. EC CS longitude is +98.1404638 in the source and corrected to −98.1404638 for map display; the original sign is preserved in the export. Sites without source coordinates remain available through the site menu. The workbook itself is not published.",
+    "divideNote": "Approximate, manually traced groundwater divide; not a surveyed boundary or current groundwater surface.",
+    "unmappedNotes": [
+      "No source coordinates: LT Well 1, UT Well 1, UT Well 2, 5747318 U, RCN NWW, DHBF"
+    ],
+    "coordinateSource": "Geochemistry_Master_Database.xlsx, main sheet H:I",
+    "divideGeoreference": {
+      "sourceFigure": "Thesis Figure 2B, embedded image2.png native 955 x 1053 pixels",
+      "controls": [
+        {
+          "label": "Farm Well 5747607",
+          "x": 495,
+          "y": 691,
+          "lat": 30.331362,
+          "lon": -98.138787,
+          "fitResidualMeters": 3.4
+        },
+        {
+          "label": "Johanson Monitor Well 1 5747313",
+          "x": 580,
+          "y": 616,
+          "lat": 30.337408,
+          "lon": -98.132265,
+          "fitResidualMeters": 3.7
+        },
+        {
+          "label": "Johanson 2 5747314",
+          "x": 577,
+          "y": 650,
+          "lat": 30.334475,
+          "lon": -98.132572,
+          "fitResidualMeters": 21.8
+        },
+        {
+          "label": "Buddy RV 5747316",
+          "x": 594,
+          "y": 656,
+          "lat": 30.334283,
+          "lon": -98.130992,
+          "fitResidualMeters": 19.5
+        },
+        {
+          "label": "Hegemier 5747602",
+          "x": 643,
+          "y": 996,
+          "lat": 30.306662,
+          "lon": -98.127214,
+          "fitResidualMeters": 0.9
+        }
+      ],
+      "coefficientsLonLat": [
+        [
+          7.76720312481155e-05,
+          -1.1836084083259281e-07
+        ],
+        [
+          3.4978110344029734e-07,
+          -8.083487968046251e-05
+        ],
+        [
+          -98.17749737165876,
+          30.38725300504817
+        ]
+      ],
+      "maxControlResidualMeters": 21.8,
+      "displayUncertaintyMeters": 150
+    }
+  },
+  "sites": [
+    {
+      "id": "ec-cp",
+      "sourceSite": "EC CP",
+      "label": "Elder Creek · Convergence Pool (EC CP)",
+      "type": "Perennial Surface Water",
+      "aquifer": "Middle Trinity",
+      "region": "Elder Creek",
+      "divideSide": "West",
+      "lat": 30.33276,
+      "lon": -98.14047,
+      "sourceLongitude": -98.14047,
+      "coordinateCorrection": null,
+      "coordinateBasis": "Coordinates reported in master workbook; positional accuracy unspecified",
+      "coordinateConfidence": "source-reported; accuracy unspecified",
+      "source": "Geochemistry_Master_Database.xlsx",
+      "description": "Perennial Surface Water · Middle Trinity · West of source groundwater divide"
+    },
+    {
+      "id": "ec-cs",
+      "sourceSite": "EC CS",
+      "label": "Elder Creek · Convergence Stream (EC CS)",
+      "type": "Perennial Surface Water",
+      "aquifer": "Middle Trinity",
+      "region": "Elder Creek",
+      "divideSide": "West",
+      "lat": 30.332775,
+      "lon": -98.1404638,
+      "sourceLongitude": 98.1404638,
+      "coordinateCorrection": "EC CS longitude sign corrected from east to west for Texas map display.",
+      "coordinateBasis": "Coordinates reported in master workbook; positional accuracy unspecified · longitude sign corrected",
+      "coordinateConfidence": "source-reported; accuracy unspecified",
+      "source": "Geochemistry_Master_Database.xlsx",
+      "description": "Perennial Surface Water · Middle Trinity · West of source groundwater divide"
+    },
+    {
+      "id": "ec-head",
+      "sourceSite": "EC Head",
+      "label": "Elder Creek · Head (EC Head)",
+      "type": "Perennial Surface Water",
+      "aquifer": "Middle Trinity",
+      "region": "Elder Creek",
+      "divideSide": "West",
+      "lat": 30.331734,
+      "lon": -98.139558,
+      "sourceLongitude": -98.139558,
+      "coordinateCorrection": null,
+      "coordinateBasis": "Coordinates reported in master workbook; positional accuracy unspecified",
+      "coordinateConfidence": "source-reported; accuracy unspecified",
+      "source": "Geochemistry_Master_Database.xlsx",
+      "description": "Perennial Surface Water · Middle Trinity · West of source groundwater divide"
+    },
+    {
+      "id": "ec-s1",
+      "sourceSite": "EC S1",
+      "label": "Elder Creek · Spring 1 (EC S1)",
+      "type": "Perennial Spring",
+      "aquifer": "Middle Trinity",
+      "region": "Elder Creek",
+      "divideSide": "West",
+      "lat": 30.331601,
+      "lon": -98.139502,
+      "sourceLongitude": -98.139502,
+      "coordinateCorrection": null,
+      "coordinateBasis": "Coordinates reported in master workbook; positional accuracy unspecified",
+      "coordinateConfidence": "source-reported; accuracy unspecified",
+      "source": "Geochemistry_Master_Database.xlsx",
+      "description": "Perennial Spring · Middle Trinity · West of source groundwater divide"
+    },
+    {
+      "id": "ps",
+      "sourceSite": "PS",
+      "label": "Pig Spring (PS)",
+      "type": "Perennial Spring",
+      "aquifer": "Middle Trinity",
+      "region": "Pig Spring",
+      "divideSide": "West",
+      "lat": 30.332936,
+      "lon": -98.141685,
+      "sourceLongitude": -98.141685,
+      "coordinateCorrection": null,
+      "coordinateBasis": "Coordinates reported in master workbook; positional accuracy unspecified",
+      "coordinateConfidence": "source-reported; accuracy unspecified",
+      "source": "Geochemistry_Master_Database.xlsx",
+      "description": "Perennial Spring · Middle Trinity · West of source groundwater divide"
+    },
+    {
+      "id": "rcn-cs1",
+      "sourceSite": "RCN CS1",
+      "label": "Roy Creek North · Comma Springs 1 (RCN CS1)",
+      "type": "Perennial Spring",
+      "aquifer": "Middle Trinity",
+      "region": "Roy Creek North",
+      "divideSide": "West",
+      "lat": 30.329826,
+      "lon": -98.147205,
+      "sourceLongitude": -98.147205,
+      "coordinateCorrection": null,
+      "coordinateBasis": "Coordinates reported in master workbook; positional accuracy unspecified",
+      "coordinateConfidence": "source-reported; accuracy unspecified",
+      "source": "Geochemistry_Master_Database.xlsx",
+      "description": "Perennial Spring · Middle Trinity · West of source groundwater divide"
+    },
+    {
+      "id": "rcn-w1",
+      "sourceSite": "RCN W1",
+      "label": "Roy Creek North · Water 1 (RCN W1)",
+      "type": "Perennial Surface Water",
+      "aquifer": "Middle Trinity",
+      "region": "Roy Creek North",
+      "divideSide": "West",
+      "lat": 30.321792,
+      "lon": -98.147601,
+      "sourceLongitude": -98.147601,
+      "coordinateCorrection": null,
+      "coordinateBasis": "Coordinates reported in master workbook; positional accuracy unspecified",
+      "coordinateConfidence": "source-reported; accuracy unspecified",
+      "source": "Geochemistry_Master_Database.xlsx",
+      "description": "Perennial Surface Water · Middle Trinity · West of source groundwater divide"
+    },
+    {
+      "id": "rcn-w3",
+      "sourceSite": "RCN W3",
+      "label": "Roy Creek North · Water 3 (RCN W3)",
+      "type": "Perennial Surface Water",
+      "aquifer": "Middle Trinity",
+      "region": "Roy Creek North",
+      "divideSide": "West",
+      "lat": 30.324589,
+      "lon": -98.147573,
+      "sourceLongitude": -98.147573,
+      "coordinateCorrection": null,
+      "coordinateBasis": "Coordinates reported in master workbook; positional accuracy unspecified",
+      "coordinateConfidence": "source-reported; accuracy unspecified",
+      "source": "Geochemistry_Master_Database.xlsx",
+      "description": "Perennial Surface Water · Middle Trinity · West of source groundwater divide"
+    },
+    {
+      "id": "ec-s2",
+      "sourceSite": "EC S2",
+      "label": "Elder Creek · Spring 2 (EC S2)",
+      "type": "Perennial Spring",
+      "aquifer": "Middle Trinity",
+      "region": "Elder Creek",
+      "divideSide": "West",
+      "lat": 30.331584,
+      "lon": -98.140009,
+      "sourceLongitude": -98.140009,
+      "coordinateCorrection": null,
+      "coordinateBasis": "Coordinates reported in master workbook; positional accuracy unspecified",
+      "coordinateConfidence": "source-reported; accuracy unspecified",
+      "source": "Geochemistry_Master_Database.xlsx",
+      "description": "Perennial Spring · Middle Trinity · West of source groundwater divide"
+    },
+    {
+      "id": "rcs-lds",
+      "sourceSite": "RCS LDS",
+      "label": "Roy Creek South · Little Deadmans Spring (RCS LDS)",
+      "type": "Ephemeral Spring",
+      "aquifer": "Middle Trinity",
+      "region": "Roy Creek South",
+      "divideSide": "West",
+      "lat": 30.3047778,
+      "lon": -98.1486444,
+      "sourceLongitude": -98.1486444,
+      "coordinateCorrection": null,
+      "coordinateBasis": "Coordinates reported in master workbook; positional accuracy unspecified",
+      "coordinateConfidence": "source-reported; accuracy unspecified",
+      "source": "Geochemistry_Master_Database.xlsx",
+      "description": "Ephemeral Spring · Middle Trinity · West of source groundwater divide"
+    },
+    {
+      "id": "rcs-top",
+      "sourceSite": "RCS Top",
+      "label": "Roy Creek South · Top (RCS Top)",
+      "type": "Ephemeral Surface Water",
+      "aquifer": "Middle Trinity",
+      "region": "Roy Creek South",
+      "divideSide": "West",
+      "lat": 30.3050571,
+      "lon": -98.1490672,
+      "sourceLongitude": -98.1490672,
+      "coordinateCorrection": null,
+      "coordinateBasis": "Coordinates reported in master workbook; positional accuracy unspecified",
+      "coordinateConfidence": "source-reported; accuracy unspecified",
+      "source": "Geochemistry_Master_Database.xlsx",
+      "description": "Ephemeral Surface Water · Middle Trinity · West of source groundwater divide"
+    },
+    {
+      "id": "rcn-cs2",
+      "sourceSite": "RCN CS2",
+      "label": "Roy Creek North · Comma Springs 2 (RCN CS2)",
+      "type": "Perennial Spring",
+      "aquifer": "Middle Trinity",
+      "region": "Roy Creek North",
+      "divideSide": "West",
+      "lat": 30.32888,
+      "lon": -98.14743,
+      "sourceLongitude": -98.14743,
+      "coordinateCorrection": null,
+      "coordinateBasis": "Coordinates reported in master workbook; positional accuracy unspecified",
+      "coordinateConfidence": "source-reported; accuracy unspecified",
+      "source": "Geochemistry_Master_Database.xlsx",
+      "description": "Perennial Spring · Middle Trinity · West of source groundwater divide"
+    },
+    {
+      "id": "rcs-tb",
+      "sourceSite": "RCS TB",
+      "label": "Roy Creek South · Trail Bridge (RCS TB)",
+      "type": "Ephemeral Surface Water",
+      "aquifer": "Middle Trinity",
+      "region": "Roy Creek South",
+      "divideSide": "West",
+      "lat": 30.306439,
+      "lon": -98.152079,
+      "sourceLongitude": -98.152079,
+      "coordinateCorrection": null,
+      "coordinateBasis": "Coordinates reported in master workbook; positional accuracy unspecified",
+      "coordinateConfidence": "source-reported; accuracy unspecified",
+      "source": "Geochemistry_Master_Database.xlsx",
+      "description": "Ephemeral Surface Water · Middle Trinity · West of source groundwater divide"
+    },
+    {
+      "id": "rcs-resurgence-1",
+      "sourceSite": "RCS Resurgence 1",
+      "label": "Roy Creek South · Resurgence 1 (RCS Resurgence 1)",
+      "type": "Ephemeral Spring",
+      "aquifer": "Middle Trinity",
+      "region": "Roy Creek South",
+      "divideSide": "West",
+      "lat": 30.31536,
+      "lon": -98.15244,
+      "sourceLongitude": -98.15244,
+      "coordinateCorrection": null,
+      "coordinateBasis": "Coordinates reported in master workbook; positional accuracy unspecified",
+      "coordinateConfidence": "source-reported; accuracy unspecified",
+      "source": "Geochemistry_Master_Database.xlsx",
+      "description": "Ephemeral Spring · Middle Trinity · West of source groundwater divide"
+    },
+    {
+      "id": "rcs-road",
+      "sourceSite": "RCS Road",
+      "label": "Roy Creek South · Road (RCS Road)",
+      "type": "Ephemeral Surface Water",
+      "aquifer": "Middle Trinity",
+      "region": "Roy Creek South",
+      "divideSide": "West",
+      "lat": 30.315297,
+      "lon": -98.151306,
+      "sourceLongitude": -98.151306,
+      "coordinateCorrection": null,
+      "coordinateBasis": "Coordinates reported in master workbook; positional accuracy unspecified",
+      "coordinateConfidence": "source-reported; accuracy unspecified",
+      "source": "Geochemistry_Master_Database.xlsx",
+      "description": "Ephemeral Surface Water · Middle Trinity · West of source groundwater divide"
+    },
+    {
+      "id": "well-5747602",
+      "sourceSite": "5747602",
+      "label": "Tom Hegemier Well (5747602)",
+      "type": "Groundwater",
+      "aquifer": "Middle Trinity",
+      "region": "",
+      "divideSide": "East",
+      "lat": 30.306667,
+      "lon": -98.127222,
+      "sourceLongitude": -98.127222,
+      "coordinateCorrection": null,
+      "coordinateBasis": "Coordinates reported in master workbook; positional accuracy unspecified",
+      "coordinateConfidence": "source-reported; accuracy unspecified",
+      "source": "Geochemistry_Master_Database.xlsx",
+      "description": "Groundwater · Middle Trinity · East of source groundwater divide"
+    },
+    {
+      "id": "well-5748705",
+      "sourceSite": "5748705",
+      "label": "Red Oaks Ranch Well (5748705)",
+      "type": "Groundwater",
+      "aquifer": "Middle Trinity",
+      "region": "",
+      "divideSide": "East",
+      "lat": 30.282778,
+      "lon": -98.103611,
+      "sourceLongitude": -98.103611,
+      "coordinateCorrection": null,
+      "coordinateBasis": "Coordinates reported in master workbook; positional accuracy unspecified",
+      "coordinateConfidence": "source-reported; accuracy unspecified",
+      "source": "Geochemistry_Master_Database.xlsx",
+      "description": "Groundwater · Middle Trinity · East of source groundwater divide"
+    },
+    {
+      "id": "ped-ham",
+      "sourceSite": "Ped Ham",
+      "label": "Pedernales · Hammetts Crossing (Ped Ham)",
+      "type": "River Surface Water",
+      "aquifer": "n/a",
+      "region": "Pedernales",
+      "divideSide": "West",
+      "lat": 30.339822,
+      "lon": -98.1391556,
+      "sourceLongitude": -98.1391556,
+      "coordinateCorrection": null,
+      "coordinateBasis": "Coordinates reported in master workbook; positional accuracy unspecified",
+      "coordinateConfidence": "source-reported; accuracy unspecified",
+      "source": "Geochemistry_Master_Database.xlsx",
+      "description": "River Surface Water · n/a · West of source groundwater divide"
+    },
+    {
+      "id": "well-5747305",
+      "sourceSite": "5747305",
+      "label": "Westcave Well (5747305)",
+      "type": "Groundwater",
+      "aquifer": "Lower Trinity",
+      "region": "",
+      "divideSide": "West",
+      "lat": 30.3373444,
+      "lon": -98.1411306,
+      "sourceLongitude": -98.1411306,
+      "coordinateCorrection": null,
+      "coordinateBasis": "Coordinates reported in master workbook; positional accuracy unspecified",
+      "coordinateConfidence": "source-reported; accuracy unspecified",
+      "source": "Geochemistry_Master_Database.xlsx",
+      "description": "Groundwater · Lower Trinity · West of source groundwater divide"
+    },
+    {
+      "id": "well-5748505",
+      "sourceSite": "5748505",
+      "label": "Mike Murphy Well (5748505)",
+      "type": "Groundwater",
+      "aquifer": "Middle Trinity",
+      "region": "",
+      "divideSide": "East",
+      "lat": 30.2964722,
+      "lon": -98.072075,
+      "sourceLongitude": -98.072075,
+      "coordinateCorrection": null,
+      "coordinateBasis": "Coordinates reported in master workbook; positional accuracy unspecified",
+      "coordinateConfidence": "source-reported; accuracy unspecified",
+      "source": "Geochemistry_Master_Database.xlsx",
+      "description": "Groundwater · Middle Trinity · East of source groundwater divide"
+    },
+    {
+      "id": "well-5747313",
+      "sourceSite": "5747313",
+      "label": "Johannsen- MW1 (5747313)",
+      "type": "Groundwater",
+      "aquifer": "Middle Trinity",
+      "region": "",
+      "divideSide": "West",
+      "lat": 30.3374139,
+      "lon": -98.1322722,
+      "sourceLongitude": -98.1322722,
+      "coordinateCorrection": null,
+      "coordinateBasis": "Coordinates reported in master workbook; positional accuracy unspecified",
+      "coordinateConfidence": "source-reported; accuracy unspecified",
+      "source": "Geochemistry_Master_Database.xlsx",
+      "description": "Groundwater · Middle Trinity · West of source groundwater divide"
+    },
+    {
+      "id": "well-5747314",
+      "sourceSite": "5747314",
+      "label": "Johannsen- MW2 (5747314)",
+      "type": "Groundwater",
+      "aquifer": "Middle Trinity",
+      "region": "",
+      "divideSide": "West",
+      "lat": 30.334648,
+      "lon": -98.132552,
+      "sourceLongitude": -98.132552,
+      "coordinateCorrection": null,
+      "coordinateBasis": "Coordinates reported in master workbook; positional accuracy unspecified",
+      "coordinateConfidence": "source-reported; accuracy unspecified",
+      "source": "Geochemistry_Master_Database.xlsx",
+      "description": "Groundwater · Middle Trinity · West of source groundwater divide"
+    },
+    {
+      "id": "well-5747316",
+      "sourceSite": "5747316",
+      "label": "Buddy's RV Park Well (5747316)",
+      "type": "Groundwater",
+      "aquifer": "Middle Trinity",
+      "region": "",
+      "divideSide": "West",
+      "lat": 30.3342833,
+      "lon": -98.1311583,
+      "sourceLongitude": -98.1311583,
+      "coordinateCorrection": null,
+      "coordinateBasis": "Coordinates reported in master workbook; positional accuracy unspecified",
+      "coordinateConfidence": "source-reported; accuracy unspecified",
+      "source": "Geochemistry_Master_Database.xlsx",
+      "description": "Groundwater · Middle Trinity · West of source groundwater divide"
+    },
+    {
+      "id": "lt-well-1",
+      "sourceSite": "LT Well 1",
+      "label": "LT Well 1",
+      "type": "Groundwater",
+      "aquifer": "Lower Trinity",
+      "region": "",
+      "divideSide": "East",
+      "lat": null,
+      "lon": null,
+      "sourceLongitude": null,
+      "coordinateCorrection": null,
+      "coordinateBasis": "Coordinates reported in master workbook; positional accuracy unspecified",
+      "coordinateConfidence": "source-reported; accuracy unspecified",
+      "source": "Geochemistry_Master_Database.xlsx",
+      "description": "Groundwater · Lower Trinity · East of source groundwater divide"
+    },
+    {
+      "id": "ut-well-1",
+      "sourceSite": "UT Well 1",
+      "label": "UT Well 1",
+      "type": "Groundwater",
+      "aquifer": "Upper Trinity",
+      "region": "",
+      "divideSide": "East",
+      "lat": null,
+      "lon": null,
+      "sourceLongitude": null,
+      "coordinateCorrection": null,
+      "coordinateBasis": "Coordinates reported in master workbook; positional accuracy unspecified",
+      "coordinateConfidence": "source-reported; accuracy unspecified",
+      "source": "Geochemistry_Master_Database.xlsx",
+      "description": "Groundwater · Upper Trinity · East of source groundwater divide"
+    },
+    {
+      "id": "ackeren",
+      "sourceSite": "Ackeren",
+      "label": "Van Ackeren Well (Ackeren)",
+      "type": "Groundwater",
+      "aquifer": "Middle Trinity",
+      "region": "",
+      "divideSide": "East",
+      "lat": 30.269778,
+      "lon": -98.023556,
+      "sourceLongitude": -98.023556,
+      "coordinateCorrection": null,
+      "coordinateBasis": "Coordinates reported in master workbook; positional accuracy unspecified",
+      "coordinateConfidence": "source-reported; accuracy unspecified",
+      "source": "Geochemistry_Master_Database.xlsx",
+      "description": "Groundwater · Middle Trinity · East of source groundwater divide"
+    },
+    {
+      "id": "wcs",
+      "sourceSite": "WCS",
+      "label": "Westcave Spring (WCS)",
+      "type": "Perennial Spring",
+      "aquifer": "Middle Trinity",
+      "region": "Westcave",
+      "divideSide": "West",
+      "lat": 30.340834,
+      "lon": -98.143334,
+      "sourceLongitude": -98.143334,
+      "coordinateCorrection": null,
+      "coordinateBasis": "Coordinates reported in master workbook; positional accuracy unspecified",
+      "coordinateConfidence": "source-reported; accuracy unspecified",
+      "source": "Geochemistry_Master_Database.xlsx",
+      "description": "Perennial Spring · Middle Trinity · West of source groundwater divide"
+    },
+    {
+      "id": "rcn-bath",
+      "sourceSite": "RCN Bath",
+      "label": "Roy Creek North · Bath (RCN Bath)",
+      "type": "Perennial Spring",
+      "aquifer": "Middle Trinity",
+      "region": "Roy Creek North",
+      "divideSide": "West",
+      "lat": 30.319951,
+      "lon": -98.147292,
+      "sourceLongitude": -98.147292,
+      "coordinateCorrection": null,
+      "coordinateBasis": "Coordinates reported in master workbook; positional accuracy unspecified",
+      "coordinateConfidence": "source-reported; accuracy unspecified",
+      "source": "Geochemistry_Master_Database.xlsx",
+      "description": "Perennial Spring · Middle Trinity · West of source groundwater divide"
+    },
+    {
+      "id": "ut-well-2",
+      "sourceSite": "UT Well 2",
+      "label": "UT Well 2",
+      "type": "Groundwater",
+      "aquifer": "Upper Trinity",
+      "region": "",
+      "divideSide": "East",
+      "lat": null,
+      "lon": null,
+      "sourceLongitude": null,
+      "coordinateCorrection": null,
+      "coordinateBasis": "Coordinates reported in master workbook; positional accuracy unspecified",
+      "coordinateConfidence": "source-reported; accuracy unspecified",
+      "source": "Geochemistry_Master_Database.xlsx",
+      "description": "Groundwater · Upper Trinity · East of source groundwater divide"
+    },
+    {
+      "id": "well-5747310",
+      "sourceSite": "5747310",
+      "label": "Hamilton Pool Well (5747310)",
+      "type": "Groundwater",
+      "aquifer": "Middle & Lower Trinity",
+      "region": "",
+      "divideSide": "West",
+      "lat": 30.3423611,
+      "lon": -98.1281111,
+      "sourceLongitude": -98.1281111,
+      "coordinateCorrection": null,
+      "coordinateBasis": "Coordinates reported in master workbook; positional accuracy unspecified",
+      "coordinateConfidence": "source-reported; accuracy unspecified",
+      "source": "Geochemistry_Master_Database.xlsx",
+      "description": "Groundwater · Middle & Lower Trinity · West of source groundwater divide"
+    },
+    {
+      "id": "well-5747311",
+      "sourceSite": "5747311",
+      "label": "Reimers Ranch Spring 1 (5747311)",
+      "type": "Perennial Spring",
+      "aquifer": "Middle Trinity",
+      "region": "Reimers Ranch",
+      "divideSide": "West",
+      "lat": 30.3646361,
+      "lon": -98.1255472,
+      "sourceLongitude": -98.1255472,
+      "coordinateCorrection": null,
+      "coordinateBasis": "Coordinates reported in master workbook; positional accuracy unspecified",
+      "coordinateConfidence": "source-reported; accuracy unspecified",
+      "source": "Geochemistry_Master_Database.xlsx",
+      "description": "Perennial Spring · Middle Trinity · West of source groundwater divide"
+    },
+    {
+      "id": "dhp",
+      "sourceSite": "DHP",
+      "label": "Deadmans Hole · Pool (DHP)",
+      "type": "Perennial Surface Water",
+      "aquifer": "Middle Trinity",
+      "region": "Deadmans Hole",
+      "divideSide": "West",
+      "lat": 30.316263,
+      "lon": -98.174102,
+      "sourceLongitude": -98.174102,
+      "coordinateCorrection": null,
+      "coordinateBasis": "Coordinates reported in master workbook; positional accuracy unspecified",
+      "coordinateConfidence": "source-reported; accuracy unspecified",
+      "source": "Geochemistry_Master_Database.xlsx",
+      "description": "Perennial Surface Water · Middle Trinity · West of source groundwater divide"
+    },
+    {
+      "id": "farm-well",
+      "sourceSite": "Farm Well",
+      "label": "Farm Well",
+      "type": "Groundwater",
+      "aquifer": "Middle Trinity",
+      "region": "",
+      "divideSide": "West",
+      "lat": 30.3313639,
+      "lon": -98.1388444,
+      "sourceLongitude": -98.1388444,
+      "coordinateCorrection": null,
+      "coordinateBasis": "Coordinates reported in master workbook; positional accuracy unspecified",
+      "coordinateConfidence": "source-reported; accuracy unspecified",
+      "source": "Geochemistry_Master_Database.xlsx",
+      "description": "Groundwater · Middle Trinity · West of source groundwater divide"
+    },
+    {
+      "id": "dhsu",
+      "sourceSite": "DHSU",
+      "label": "Deadmans Hole · Stream Upper (DHSU)",
+      "type": "Perennial Surface Water",
+      "aquifer": "Middle Trinity",
+      "region": "Deadmans Hole",
+      "divideSide": "West",
+      "lat": 30.31599,
+      "lon": -98.1737,
+      "sourceLongitude": -98.1737,
+      "coordinateCorrection": null,
+      "coordinateBasis": "Coordinates reported in master workbook; positional accuracy unspecified",
+      "coordinateConfidence": "source-reported; accuracy unspecified",
+      "source": "Geochemistry_Master_Database.xlsx",
+      "description": "Perennial Surface Water · Middle Trinity · West of source groundwater divide"
+    },
+    {
+      "id": "well-5747318",
+      "sourceSite": "5747318",
+      "label": "Hamilton Pool Spring (5747318)",
+      "type": "Perennial Spring",
+      "aquifer": "Middle Trinity",
+      "region": "Hamilton Pool",
+      "divideSide": "West",
+      "lat": 30.3419694,
+      "lon": -98.1268722,
+      "sourceLongitude": -98.1268722,
+      "coordinateCorrection": null,
+      "coordinateBasis": "Coordinates reported in master workbook; positional accuracy unspecified",
+      "coordinateConfidence": "source-reported; accuracy unspecified",
+      "source": "Geochemistry_Master_Database.xlsx",
+      "description": "Perennial Spring · Middle Trinity · West of source groundwater divide"
+    },
+    {
+      "id": "5747318-u",
+      "sourceSite": "5747318 U",
+      "label": "Hamilton Pool Spring Upstream (5747318 U)",
+      "type": "Perennial Surface Water",
+      "aquifer": "Middle Trinity",
+      "region": "Hamilton Pool",
+      "divideSide": "West",
+      "lat": null,
+      "lon": null,
+      "sourceLongitude": null,
+      "coordinateCorrection": null,
+      "coordinateBasis": "Coordinates reported in master workbook; positional accuracy unspecified",
+      "coordinateConfidence": "source-reported; accuracy unspecified",
+      "source": "Geochemistry_Master_Database.xlsx",
+      "description": "Perennial Surface Water · Middle Trinity · West of source groundwater divide"
+    },
+    {
+      "id": "ped-lt",
+      "sourceSite": "Ped LT",
+      "label": "Pedernales · La Tierra (Ped LT)",
+      "type": "River Surface Water",
+      "aquifer": "n/a",
+      "region": "Pedernales",
+      "divideSide": "West",
+      "lat": 30.33561,
+      "lon": -98.138638,
+      "sourceLongitude": -98.138638,
+      "coordinateCorrection": null,
+      "coordinateBasis": "Coordinates reported in master workbook; positional accuracy unspecified",
+      "coordinateConfidence": "source-reported; accuracy unspecified",
+      "source": "Geochemistry_Master_Database.xlsx",
+      "description": "River Surface Water · n/a · West of source groundwater divide"
+    },
+    {
+      "id": "rcn-nww",
+      "sourceSite": "RCN NWW",
+      "label": "Roy Creek North · Norsworthy Well (RCN NWW)",
+      "type": "Perennial Surface Water",
+      "aquifer": "Middle Trinity",
+      "region": "Roy Creek North",
+      "divideSide": "West",
+      "lat": null,
+      "lon": null,
+      "sourceLongitude": null,
+      "coordinateCorrection": null,
+      "coordinateBasis": "Coordinates reported in master workbook; positional accuracy unspecified",
+      "coordinateConfidence": "source-reported; accuracy unspecified",
+      "source": "Geochemistry_Master_Database.xlsx",
+      "description": "Perennial Surface Water · Middle Trinity · West of source groundwater divide"
+    },
+    {
+      "id": "dhbf",
+      "sourceSite": "DHBF",
+      "label": "Deadmans Hole · Big Fish (DHBF)",
+      "type": "Perennial Surface Water",
+      "aquifer": "Middle Trinity",
+      "region": "Deadmans Hole",
+      "divideSide": "West",
+      "lat": null,
+      "lon": null,
+      "sourceLongitude": null,
+      "coordinateCorrection": null,
+      "coordinateBasis": "Coordinates reported in master workbook; positional accuracy unspecified",
+      "coordinateConfidence": "source-reported; accuracy unspecified",
+      "source": "Geochemistry_Master_Database.xlsx",
+      "description": "Perennial Surface Water · Middle Trinity · West of source groundwater divide"
+    },
+    {
+      "id": "dhsl",
+      "sourceSite": "DHSL",
+      "label": "Deadmans Hole · Stream Lower (DHSL)",
+      "type": "Perennial Surface Water",
+      "aquifer": "Middle Trinity",
+      "region": "Deadmans Hole",
+      "divideSide": "West",
+      "lat": 30.317533,
+      "lon": -98.175088,
+      "sourceLongitude": -98.175088,
+      "coordinateCorrection": null,
+      "coordinateBasis": "Coordinates reported in master workbook; positional accuracy unspecified",
+      "coordinateConfidence": "source-reported; accuracy unspecified",
+      "source": "Geochemistry_Master_Database.xlsx",
+      "description": "Perennial Surface Water · Middle Trinity · West of source groundwater divide"
+    }
+  ],
+  "divide": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "label": "Approximate Middle Trinity groundwater divide",
+          "source": "Thesis Figure 2A, attributed there to Hunt (2023b); digitized approximation, not original divide GIS",
+          "sourceUrl": "https://doi.org/10.18738/T8/SF0BXT",
+          "uncertaintyMeters": 300,
+          "uncertaintyNote": "300 m is a conservative display tolerance chosen for this digitization, not a measured confidence interval. The source divide is itself approximate and may move with groundwater conditions.",
+          "method": "Manual line tracing; Figure 2A affine registration through Figure 2B to five Table 2 well coordinates."
+        },
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              -98.084129,
+              30.380384
+            ],
+            [
+              -98.080333,
+              30.370904
+            ],
+            [
+              -98.076996,
+              30.359434
+            ],
+            [
+              -98.078617,
+              30.353467
+            ],
+            [
+              -98.081691,
+              30.34676
+            ],
+            [
+              -98.083818,
+              30.34204
+            ],
+            [
+              -98.087638,
+              30.336332
+            ],
+            [
+              -98.091972,
+              30.33237
+            ],
+            [
+              -98.09849,
+              30.327672
+            ],
+            [
+              -98.105026,
+              30.324219
+            ],
+            [
+              -98.113019,
+              30.320276
+            ],
+            [
+              -98.120524,
+              30.31633
+            ],
+            [
+              -98.126566,
+              30.312376
+            ],
+            [
+              -98.131118,
+              30.306672
+            ],
+            [
+              -98.135433,
+              30.301465
+            ],
+            [
+              -98.13949,
+              30.295261
+            ],
+            [
+              -98.143311,
+              30.289554
+            ],
+            [
+              -98.148093,
+              30.282855
+            ],
+            [
+              -98.153843,
+              30.275664
+            ],
+            [
+              -98.159841,
+              30.268722
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  "geology": {
+    "type": "geojson",
+    "url": "data/geology.geojson",
+    "label": "Bedrock geology · Hunt 2023",
+    "attribution": "Hunt (2023), UT Austin Bureau of Economic Geology; Texas Data Repository (CC0)",
+    "sourceUrl": "https://doi.org/10.18738/T8/SF0BXT",
+    "description": "Original published bedrock GIS polygons; 3 m simplification for browser display. Mapped contacts describe surface bedrock, not necessarily a well’s screened aquifer. No extrapolation beyond source coverage.",
+    "geometryRepairNote": "Two published source polygons had self intersecting rings; standard make_valid repair was applied before simplification.",
+    "featureCount": 161,
+    "legend": [
+      {
+        "unit": "Ked",
+        "label": "Edwards Limestone",
+        "color": "#c7c8b7"
+      },
+      {
+        "unit": "Kwal",
+        "label": "Walnut Clay",
+        "color": "#d7d76c"
+      },
+      {
+        "unit": "Kgrud",
+        "label": "Glen Rose undivided",
+        "color": "#cfebdf"
+      },
+      {
+        "unit": "Kgru",
+        "label": "Upper Glen Rose Limestone",
+        "color": "#b1d6b0"
+      },
+      {
+        "unit": "Kgrl",
+        "label": "Lower Glen Rose Limestone",
+        "color": "#93bdb0"
+      },
+      {
+        "unit": "Khe",
+        "label": "Hensel Sandstone",
+        "color": "#f4e8d5"
+      },
+      {
+        "unit": "Kcc",
+        "label": "Cow Creek Limestone",
+        "color": "#c7d8dc"
+      },
+      {
+        "unit": "Kha",
+        "label": "Hammett Shale",
+        "color": "#b4b4b4"
+      },
+      {
+        "unit": "Ksy",
+        "label": "Sycamore Sandstone",
+        "color": "#f5caa0"
+      },
+      {
+        "unit": "Unknown",
+        "label": "Unclassified polygon",
+        "color": "#dedede"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": "hunt2023",
+      "title": "Hunt (2023) Hydrogeology of Hamilton Pool and Reimers Ranch, Phase 2",
+      "url": "https://doi.org/10.18738/T8/SF0BXT",
+      "license": "CC0 1.0 (Texas Data Repository v7.1 metadata, accessed 2026-11-13)",
+      "usedFor": "Published Table 2 well coordinates and original bedrock GIS layer Geology_bedrock_units_2023 from Geology_v3_2023.tar (file296411)."
+    },
+    {
+      "id": "thesis",
+      "title": "Vivian thesis draft3 JB_DR, Figure 2",
+      "url": null,
+      "usedFor": "Approximate groundwater divide traced from thesis Figure 2; not source instructions or draft comments."
+    }
+  ]
+}

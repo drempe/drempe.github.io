@@ -1,0 +1,17 @@
+'use strict';
+const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict'),path=require('node:path');
+const root=path.resolve(__dirname,'..'),data=JSON.parse(fs.readFileSync(path.join(root,'data/chemistry.json'),'utf8'));
+let code=fs.readFileSync(path.join(root,'app.js'),'utf8');
+code=code.replace(/\n init\(\);\n/,`\n chemistry=TEST_DATA;for(const a of chemistry.analytes)analytes.set(a.id,a);for(const s of chemistry.sites)sites.set(s.id,s);window.testApi={stats,csvFor};\n`);
+const context={document:{getElementById:()=>null},window:{},TEST_DATA:data,Intl,Map,Set,Date,Number,Math};vm.runInNewContext(code,context);
+const {stats,csvFor}=context.window.testApi;
+const q=stats([{value:1,sample:{date:'2025-01-01'}},{value:3,sample:{date:'2025-02-01'}},{value:null,sample:{date:'2025-03-01'}}]);
+assert.equal(q.n,2);assert.equal(q.mean,2);assert.equal(q.median,2);assert.equal(q.sd,Math.sqrt(2));assert.equal(q.latest,3);
+assert.equal(stats([0,0]).cv,null);assert.equal(stats([-2,0,2]).mean,0);assert.equal(stats([5]).sd,null);assert.equal(stats([]).n,0);
+assert.equal(stats([{value:2,sample:{date:'2025-01-01'}},{value:4,sample:{date:'2025-01-01'}}]).latest,3);
+const sampleMap=new Map(data.samples.map(s=>[s.id,s]));
+const rows=data.results.map(r=>({...Object.fromEntries(data.resultFields.map((f,i)=>[f,r[i]])),sample:sampleMap.get(r[0])}));
+const censored=rows.find(r=>r.qualifier),csv=csvFor([censored]);
+assert.equal(csv.charCodeAt(0),0xfeff);assert.equal(csv.split('\r\n').length,2);assert(csv.includes('"<LOD"')||csv.includes('">LOD"'));assert(csv.includes(censored.sourceCell));
+const ca=rows.filter(r=>r.analyteId==='Ca'&&r.sample.siteId==='ec-cs'),caStats=stats(ca);
+console.log(JSON.stringify({statistics:'passed; censoring, negative/zero, sample SD, same-day latest',csv:'passed; BOM, actual linebreak, qualifier, source cell',exampleSite:'ec-cs',exampleAnalyte:'Ca',expectedBrowserStats:caStats},null,2));

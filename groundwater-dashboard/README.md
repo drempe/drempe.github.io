@@ -1,25 +1,21 @@
-# Vivian Yale thesis water chemistry atlas
+# Pedernales water chemistry atlas
 
-Live page: https://drempe.github.io/groundwater-dashboard/.
+Live page: https://drempe.github.io/groundwater-dashboard/
 
-## Reconstruction from the raw files
+The dashboard uses the supplied processed **Geochemistry_Master_Database.xlsx** main sheet. The original workbook is read without modification and is not uploaded. Separate blank and replicate sheets are not additional environmental samples. The earlier local raw-data reconstruction is not used in this publication.
 
-The thesis methods and original laboratory files can be used to reconstruct a dataset. A finished final spreadsheet would help validate that reconstruction, but is not required to begin it. The working reconstruction selects an analytical channel for each element and run, traces source cells, resolves documented per-ion dilution choices, calculates field-blank fractions and corrections, and checks detection limits against the thesis's Table S2.
+The publication cohort requires a reported charge-balance error within ±10%, complete major-ion inputs, and recalculated error within ±10%. Explicit `<LOD` ion inputs contribute zero for this balance check only. Missing and `removed` ions hold back a record. The [audit](data-audit.md) documents the formula, assumptions, exclusions and counts. This verifies ion balance, not independent approval of every measurement or drinking-water compliance.
 
-An initial major-cation reconstruction is retained locally with complete source and decision lineage. It is a working product, not a claim of exact recovery of the author's final dataset. Documented source disagreements remain visible rather than being forced to match the thesis.
+The current derived dataset contains 376 site/date records across 40 sites (34 mapped), 50 measurements, 11,830 exact numeric values and 4,822 qualified values. `<LOD` and `>LOD` remain text and do not enter numeric statistics. Removed measurements are omitted. There is one selector entry per analyte, using aqueous mg/L or µg/L and separate units for bacteria, isotopes and field measurements. Date filters use collection dates; analysis dates are result-specific. CSV exports include source cells, units, qualifiers, charge balance and coordinate provenance.
 
-The previous separate database's automated USE/REVIEW/10x blank rules do not determine thesis-method eligibility.
+Map points use workbook coordinates. EC CS longitude is corrected from east to west for Texas display; the source sign remains in the export. Six unlocated sites remain accessible through the site menu. The approximate divide and published bedrock geology are retained, with sources and limitations described in the app and `geography-notes.md`.
 
-## What remains before numerical publication
+Regenerate the derived assets (requires Python and openpyxl):
 
-The thesis uses only samples with absolute charge-balance error at or below 10%, and averages replicate pairs only when both satisfy that criterion. This requires matched sulfate, bicarbonate, chloride and nitrate results in addition to Ca, Mg, Na, K and Sr. Complete matched anion/alkalinity inputs have not been identified in the supplied cation folder. Source ambiguities and several method details also remain under review.
+```sh
+python3 scripts/import_master_database.py /path/to/Geochemistry_Master_Database.xlsx
+python3 scripts/validate_publication.py /path/to/Geochemistry_Master_Database.xlsx
+node scripts/check_statistics.cjs
+```
 
-The public dataset therefore still contains zero concentrations and downloads remain disabled. Locations, geology and the approximate groundwater divide are retained as geographic context. The public notice describes the reconstruction status; it does not say that a finished final table is a prerequisite.
-
-## Display and source records
-
-One element appears once in the selector. Isotope, gas mode and selected dilution belong in each measurement's provenance. The thesis's reported blank corrections, exclusions, censoring and sample-level charge balance must be accounted for before any reconstructed result is displayed as eligible.
-
-The working pipeline, evidence manifests, review and candidate data are kept in the local `reconstruction/` folder, excluded from public deployment. `data/chemistry.json` is the separate, currently empty publication dataset. Working exports cannot automatically become public concentrations.
-
-Original thesis and laboratory files remain in their original locations and are read only. The map uses Leaflet 1.9.4 under its BSD 2-Clause license, with provider attribution retained. Local geology polygons and map provenance are documented in `geography-notes.md`. Publication changes only this dashboard directory in the GitHub Pages repository.
+Serve this directory with any static HTTP server. No build step or API key is required. Leaflet 1.9.4 and provider attributions are retained. Deploy only the explicit dashboard asset list; never publish the source workbook, `scratch/`, `reconstruction/`, or other private research materials. Updating this directory on GitHub Pages preserves the other projects in the repository.
